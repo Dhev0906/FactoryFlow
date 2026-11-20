@@ -40,6 +40,7 @@ INSTALLED_APPS = [
 
     'accounts',
     'factory_masters',
+    'inventory',
 ]
 
 AUTH_USER_MODEL = 'accounts.User'
