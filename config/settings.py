@@ -41,6 +41,9 @@ INSTALLED_APPS = [
     'accounts',
     'factory_masters',
     'inventory',
+    'purchases',
+    'production',
+    'sales',
 ]
 
 AUTH_USER_MODEL = 'accounts.User'
@@ -140,3 +143,5 @@ LOGIN_URL = "login"
 LOGIN_REDIRECT_URL = "dashboard"
 
 LOGOUT_REDIRECT_URL = "login"
+
+FACTORYFLOW_STATE_CODE = "33"
