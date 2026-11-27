@@ -1,16 +1,8 @@
-
 from django.contrib import admin
-from django.urls import path, include, reverse_lazy
-from django.views.generic import RedirectView
-
+from django.urls import path
+from config.dashboard_views import dashboard
 
 urlpatterns = [
+    path("", dashboard, name="dashboard"),
     path("admin/", admin.site.urls),
-
-    path("", RedirectView.as_view(
-        url=reverse_lazy("dashboard"),
-        permanent=False
-    )),
-
-    path("", include("accounts.urls")),
 ]
